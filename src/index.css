@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0F0F14;
+  color: #FFFFFF;
+  width: 375px;
+  height: 600px;
+  overflow: hidden;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2A2D3A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #AB9FF2;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8B5CF6;
+}
+
+/* Custom button styles */
+.btn-primary {
+  @apply bg-phantom-primary hover:bg-phantom-secondary text-white font-medium py-3 px-6 rounded-lg transition-colors duration-200;
+}
+
+.btn-secondary {
+  @apply bg-phantom-gray hover:bg-phantom-gray-light text-white font-medium py-3 px-6 rounded-lg transition-colors duration-200;
+}
+
+.btn-outline {
+  @apply border border-phantom-primary text-phantom-primary hover:bg-phantom-primary hover:text-white font-medium py-3 px-6 rounded-lg transition-all duration-200;
+}
+
+/* Input styles */
+.input-phantom {
+  @apply bg-phantom-gray border border-phantom-gray-light text-white placeholder-phantom-text-secondary rounded-lg px-4 py-3 focus:outline-none focus:border-phantom-primary transition-colors duration-200;
+}
+
+/* Card styles */
+.card-phantom {
+  @apply bg-phantom-gray rounded-xl p-4 border border-phantom-gray-light;
+}
+
+/* Animation classes */
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
